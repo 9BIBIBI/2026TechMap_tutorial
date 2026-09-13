@@ -75,7 +75,7 @@
             }
 
             @Step {
-                Particle Emitter의 Particles 탭에서 Properties > Size 값을 `0.15`로 변경하여 파티클의 크기를 조절합니다.
+                Particle Emitter의 Particles 탭에서 Properties > Size 값을 `0.015`로 변경하여 파티클의 크기를 조절합니다.
 
                 @Image(source: "C2_11.png", alt: "눈 파티클의 Birth Rate를 조절하는 화면 placeholder")
             }
