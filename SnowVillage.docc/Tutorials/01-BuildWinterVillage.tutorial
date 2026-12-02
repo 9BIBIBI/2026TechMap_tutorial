@@ -1,15 +1,15 @@
 @Tutorial(time: 15) {
     @Intro(title: "3D 에셋 임포트 및 씬 구성") {
-        Reality Composer Pro 3에서 새 프로젝트를 만들고, 3D 에셋과 조명을 추가하여 자유롭게 겨울 디오라마를 구성합니다.
+        Reality Composer Pro 3에서 새 프로젝트를 만들고, 3D 에셋과 조명을 추가하여 자유롭게 겨울 디오라마를 구성합니다. 이 장을 마치면 바닥 위에 이글루와 나무, 눈사람이 배치된 마을을 확인할 수 있습니다. 눈과 애니메이션은 다음 장에서 추가합니다.
 
-        @Image(source: "C1_11.png", alt: "눈 효과를 넣기 전 겨울 마을 배치 화면 placeholder")
+        @Image(source: "C1_11.png", alt: "Floor 위에 이글루, 나무, 눈사람과 소품을 배치한 겨울 디오라마")
     }
 
     @Section(title: "프로젝트 만들기") {
         @ContentAndMedia {
-            Reality Composer Pro 3의 빈 프로젝트를 만들고, 다운로드한 3D 에셋을 Project Browser에 불러옵니다.
+            Reality Composer Pro 3의 빈 프로젝트를 만들고, 다운로드한 3D 에셋을 화면 하단의 Project Browser에 불러옵니다. Project Browser는 프로젝트에서 사용할 에셋을 모아두는 영역입니다.
 
-            @Image(source: "C1_01.png", alt: "필요한 에셋이 모두 표시된 Project Browser placeholder")
+            @Image(source: "C1_01.png", alt: "에셋이 표시된 Project Browser")
         }
 
 
@@ -17,34 +17,46 @@
             @Step {
                 Reality Composer Pro 3를 실행합니다. Create New를 선택하여 빈 프로젝트를 만듭니다.
 
+                @Image(source: "C1_02.png", alt: "Reality Composer Pro 3의 새 프로젝트 생성 화면")
+            }
+
+            @Step {
                 프로젝트가 열리면 화면 중앙의 Viewport에서 3D 장면을 확인할 수 있으며, 화면 왼쪽 목록에서 장면에 추가된 오브젝트를 선택할 수 있습니다.
 
-                @Image(source: "C1_02.png", alt: "Reality Composer Pro 3 Welcome 화면 placeholder")
+                아래 이미지에서 빨간 박스로 표시된 영역이 Viewport입니다. Viewport에서 3D 장면을 확인하고 에셋을 배치할 수 있습니다.
+
+                @Image(source: "RCP-interface-guide.png", alt: "화면 중앙의 Viewport 영역을 표시한 새 프로젝트 화면")
             }
 
             @Step {
-                아래 링크에서, 겨울 디오라마 제작에 필요한 3D 에셋을 다운로드합니다.
+                아래 링크에서, 겨울 디오라마 제작에 필요한 3D 에셋을 다운로드하고 압축을 풉니다. `downloads` 폴더 안의 `00_LICENSE.txt`에서 에셋 이용 조건을 확인할 수 있습니다.
 
                 제공되는 3D 에셋은 본 튜토리얼 제작자가 직접 제작한 저작물입니다. 본 튜토리얼 실습 및 개인 학습 목적으로만 사용할 수 있으며, 에셋 원본과 수정본의 무단 재배포, 판매 및 상업적 이용을 금지합니다. 모든 저작권은 제작자에게 있습니다.\
-                다운로드 링크 : [downloads.zip](https://raw.githubusercontent.com/9BIBIBI/2026TechMap_tutorial/main/downloads.zip) 
+                다운로드 링크 : [downloads.zip](https://raw.githubusercontent.com/9BIBIBI/2026TechMap_tutorial/main/downloads.zip)
+
+                @Image(source: "downloaded-assets-guide.png", alt: "압축을 푼 downloads 폴더 안의 USDZ 에셋 7개와 00_LICENSE.txt")
             }
 
             @Step {
-                Project Browser에서 `Import Asset` 아이콘을 눌러 Finder를 엽니다.
+                화면 하단의 Project Browser에서 빨간 박스로 표시한 `Import Asset` 아이콘을 눌러 파일 선택 창을 엽니다.
 
-                @Image(source: "C1_01_1.png", alt: "새 Reality Composer Pro 프로젝트 생성 화면 placeholder")
+                @Image(source: "import-asset-detail.png", alt: "Project Browser의 Import Asset 아이콘을 표시한 화면")
             }
 
             @Step {
-                다운로드한 3D 에셋(Floor, Igloo, Tree, Rock, Log, Signpost, Snowman)들을 모두 선택하고 Open을 눌러 Project Browser로 임포트합니다.
+                `downloads` 폴더에서 3D 에셋(Floor, Igloo, Tree, Rock, Log, Signpost, Snowman)의 `.usdz` 파일 7개를 선택합니다. 맨 앞의 `00_LICENSE.txt`는 선택하지 않습니다.
 
-                @Image(source: "C1_03.png", alt: "SnowVillage 프로젝트 이름 입력 화면 placeholder")
+                `Command` 키를 누른 상태에서 파일을 각각 클릭하면 여러 파일을 선택할 수 있습니다. 선택이 끝나면 Open을 눌러 Project Browser로 임포트합니다.
+
+                @Image(source: "asset-selection-guide.png", alt: "맨 앞의 00_LICENSE.txt를 제외한 USDZ 에셋 7개가 선택된 가져오기 화면")
             }
 
             @Step {
-                Project Browser에서 7개 에셋이 모두 보이는지 확인합니다. 오른쪽 미리보기 창에서 에셋을 확인할 수 있습니다.
+                Project Browser에서 7개 에셋이 모두 보이는지 확인합니다. 에셋을 클릭하면 오른쪽 미리보기 창에서 모양을 확인할 수 있습니다.
 
-                @Image(source: "C1_04.png", alt: "Floor, Igloo, Tree, Rock, Log, Signpost, Snowman이 표시된 Project Browser placeholder")
+                아직 Viewport에 에셋이 보이지 않아도 됩니다. 지금은 사용할 파일만 가져온 상태이며, 다음 단계에서 장면에 배치합니다.
+
+                @Image(source: "C1_04.png", alt: "Floor, Igloo, Tree, Rock, Log, Signpost, Snowman이 표시된 Project Browser")
             }
         }
     }
@@ -53,60 +65,64 @@
         @ContentAndMedia {
             3D 에셋들을 Viewport에 배치합니다. 이동, 회전, 스케일 값을 조절하여 씬을 자유롭게 구성합니다.
 
-            @Image(source: "C1_11.png", alt: "Floor 위에 Igloo가 배치된 화면 placeholder")
+            @Image(source: "C1_11.png", alt: "Floor 위에 이글루, 나무, 눈사람과 소품을 배치한 겨울 디오라마")
         }
 
         @Steps {
             @Step {
                 Project Browser의 Floor 에셋을 Viewport 또는 왼쪽 오브젝트 목록 창으로 드래그하여 장면에 추가합니다.
 
-                목록 창에 에셋을 드래그하면 에셋의 Position X, Y, Z 값이 0으로 설정됩니다.
+                아래 이미지에서 왼쪽 빨간 박스는 오브젝트 목록 창이고, 오른쪽 빨간 박스는 Viewport입니다. 두 영역 중 한 곳으로 드래그하면 됩니다.
 
-                @Image(source: "C1_05.png", alt: "Floor 에셋을 장면에 추가하는 화면 placeholder")
+                @Image(source: "C1_05.png", alt: "왼쪽 오브젝트 목록 창과 오른쪽 Viewport를 각각 빨간 박스로 표시한 화면")
             }
 
             @Step {
                 Floor를 선택하고 화면 오른쪽 속성 영역의 Transform에서 Position X, Y, Z를 각각 `0`으로 입력합니다. Floor가 이후 배치의 기준점이 됩니다.
 
-                @Image(source: "C1_06.png", alt: "Floor의 Position X Y Z가 모두 0인 속성 창 화면 placeholder")
+                Position은 장면에서의 위치를 나타내며, Y는 높이입니다. 이전 단계에서 오브젝트 목록 창으로 드래그한 경우에는 X, Y, Z 값이 자동으로 `0`으로 설정됩니다. 값이 모두 `0`이라면 그대로 진행합니다.
+
+                @Image(source: "floor-position-detail.png", alt: "Floor의 Position X, Y, Z 입력란을 표시한 화면")
             }
 
             @Step {
                 Project Browser에서 Igloo를 Floor 위로 드래그하고 디오라마의 중심이 될 위치에 놓습니다. Floor 아래로 파묻히거나 공중에 뜨지 않았는지 옆 각도에서도 확인합니다.
 
-                `Option` 키를 누른 상태에서 마우스를 화면에서 이리저리 드래그 하면 시점을 회전하여 장면을 여러 각도에서 확인할 수 있습니다.
+                `Option` 키를 누른 상태에서 Viewport 안을 드래그하면 시점을 회전하여 장면을 여러 각도에서 확인할 수 있습니다. 에셋의 위치가 바뀌는 것이 아니라, 장면을 바라보는 방향이 바뀝니다.
 
-                @Image(source: "C1_07.png", alt: "Floor 위에 배치한 Igloo placeholder")
+                @Image(source: "C1_07.png", alt: "Floor 위에 배치한 Igloo")
             }
 
             @Step {
-                Project Browser에서 Tree를 Floor 위로 드래그하여 에셋을 추가합니다. Tree가 선택된 상태에서 Gizmo의 화살표를 사용하여 위치를 이동합니다. 
+                Project Browser에서 Tree를 Floor 위로 드래그하여 에셋을 추가합니다. Tree가 선택된 상태에서 `W` 키를 눌러 Move Gizmo로 전환하고, 화살표를 사용하여 위치를 이동합니다.
 
-                Gizmo는 Viewport에서 선택한 오브젝트의 위치와 방향을 조절하는 도구입니다. 빨간색은 X축, 초록색은 Y축, 파란색은 Z축을 나타내며, 화살표를 드래그하면 오브젝트를 이동할 수 있습니다.
+                Gizmo는 Viewport에서 선택한 오브젝트의 위치와 방향을 조절하는 도구입니다. 빨간색은 X축, 초록색은 Y축, 파란색은 Z축을 나타내며, 화살표를 드래그하면 오브젝트를 이동할 수 있습니다. 중앙의 회색 원형 핸들을 잡고 드래그하면 한 축에 제한되지 않고 화면을 따라 자유롭게 위치를 이동할 수 있습니다.
 
-                @Image(source: "C1_08.png", alt: "Floor 위에 배치한 Igloo placeholder")
+                @Image(source: "move-gizmo-center-guide.png", alt: "Tree의 이동 Gizmo에서 X, Y, Z축 화살표와 중앙의 회색 원형 핸들을 표시한 화면")
             }
 
             @Step {
-                그대로 Tree가 선택된 상태에서 `R` 키를 눌러 Scale Gizmo로 전환하고, Scale Gizmo 중앙의 사각형 핸들을 잡고 위아래로 움직여 Tree의 크기를 균일하게 조절합니다.
+                그대로 Tree가 선택된 상태에서 `R` 키를 눌러 Scale Gizmo로 전환하고, 아래 확대 화면에서 화살표가 가리키는 Scale Gizmo 중앙의 사각형 핸들을 잡고 위아래로 움직여 Tree의 크기를 균일하게 조절합니다.
 
                 정확한 수치로 크기를 조절하고 싶다면 에셋을 선택한 상태에서 우측 속성 창의 Transform Component > Scale에서 X, Y, Z 값을 입력합니다. 세 축에 같은 값을 입력하면 에셋의 비율은 유지한 채 크기를 조절할 수 있습니다.
 
-                @Image(source: "C1_09.png", alt: "Igloo 옆에 Tree 하나를 배치한 화면 placeholder")
+                @Image(source: "tree-scale-arrow-guide.png", alt: "확대 화면의 화살표로 Scale Gizmo 중앙 사각형 핸들을 가리키고 Scale 입력란을 표시한 화면")
             }
 
             @Step {
-                디오라마에 Tree 에셋을 더 추가하고 싶다면, Tree를 선택한 상태에서 `Command-D`를 눌러 복제할 수 있습니다. 복제된 에셋은 기존 자리에 복제되니 복제 후에는 적당한 위치로 이동시켜야 합니다.
+                디오라마에 Tree 에셋을 더 추가하고 싶다면, Tree를 선택한 상태에서 `Command-D`를 눌러 복제할 수 있습니다. 복제된 에셋은 기존 자리에 복제되니 `W` 키를 눌러 Move Gizmo로 전환한 뒤 적당한 위치로 이동시켜야 합니다.
 
-                @Image(source: "C1_10.png", alt: "Command-D로 복제한 여러 Tree placeholder")
+                복제 직후에는 두 Tree가 겹쳐 하나처럼 보일 수 있습니다. 왼쪽 오브젝트 목록에 Tree가 추가되었는지 확인한 뒤 이동합니다.
+
+                @Image(source: "C1_10.png", alt: "복제한 Tree를 서로 다른 위치로 이동한 겨울 디오라마")
             }
 
             @Step {
                 남은 3D 에셋(Rock, Log, Signpost, Snowman)을 추가하여 디오라마를 자유롭게 구성합니다.
 
-                **Transform 단축키** `W`: 이동, `E`: 회전, `R`: 크기 조절
+                배치가 끝나면 시점을 돌려 에셋이 Floor 위에 놓여 있는지 확인합니다. 위치와 개수는 예시와 같지 않아도 됩니다. **Transform 단축키** `W`: 이동, `E`: 회전, `R`: 크기 조절
 
-                @Image(source: "C1_11.png", alt: "Command-D로 복제한 여러 Tree placeholder")
+                @Image(source: "C1_11.png", alt: "Floor 위에 이글루, 나무, 눈사람과 소품을 배치한 겨울 디오라마")
             }
 
         }
@@ -115,24 +131,33 @@
 
     @Section(title: "Directional Light 추가하기") {
         @ContentAndMedia {
-            Directional Light를 추가합니다. Directional Light의 Color, Intensity, Rotation 값을 조절합니다.
+            Directional Light는 한 방향에서 비추는 빛입니다. 빛의 색상(Color), 밝기(Intensity), 방향(Rotation)을 조절하여 마을의 분위기를 만듭니다.
 
 
-            @Image(source: "C1_15.png", alt: "눈을 추가하기 전 완성된 겨울 마을 placeholder")
+            @Image(source: "directional-light-intensity-detail.png", alt: "Directional Light의 Intensity를 조절하는 화면")
         }
 
         @Steps {
             @Step {
-                아무것도 선택하지 않은 상태에서 왼쪽 목록 창 하단의 `+` 버튼을 누릅니다. `Add Child Entity > Empty`를 선택하여 빈 Entity를 생성하고 이름을 `DirectionalLight`로 변경합니다.
-                
+                아무것도 선택하지 않은 상태에서 왼쪽 목록 창 하단의 `+` 버튼을 누릅니다. `Add Child Entity > Empty`를 선택하여 빈 Entity를 생성합니다.
 
-                @Image(source: "C1_12.png", alt: "Move Gizmo로 Tree의 위치를 조정하는 화면 placeholder")
+                Entity는 장면을 구성하는 오브젝트입니다. 빈 Entity는 형태가 없으므로 Viewport에 새 물체가 보이지 않아도 됩니다. 왼쪽 목록에 항목이 추가되었는지 확인합니다.
+
+                @Image(source: "empty-entity-detail.png", alt: "왼쪽 오브젝트 목록에서 빈 Entity를 추가하는 화면")
+            }
+
+            @Step {
+                왼쪽 목록에서 방금 만든 Entity를 선택하고 `Return` 키를 누릅니다. 이름 입력란에 `DirectionalLight`를 입력한 뒤 다시 `Return` 키를 눌러 이름을 변경합니다.
+
+                @Image(source: "entity-rename-guide.png", alt: "DirectionalLight의 이름 입력란이 활성화된 화면")
             }
 
             @Step {
                 `DirectionalLight` Entity를 선택하고 `Space` 키를 누르거나 오른쪽 속성 창의 `Add Component`를 선택합니다. 검색창에서 `Directional Light`를 찾아 Component를 추가합니다.
 
-                @Image(source: "C1_14.png", alt: "Rotate Gizmo로 Tree의 방향을 조정하는 화면 placeholder")
+                Component는 Entity에 기능을 추가하는 항목입니다. 오른쪽 속성 창에 Directional Light 항목이 나타나면 조명 기능이 추가된 상태입니다.
+
+                @Image(source: "directional-light-component-detail.png", alt: "Directional Light 검색창, 검색 결과와 Add Component 버튼을 확대한 화면")
             }
 
             @Step {
@@ -140,19 +165,21 @@
 
                 Intensity 숫자 입력칸에 마우스 포인터를 올리고 `Option` 키를 누른 상태에서 좌우로 드래그하면 값을 빠르게 조절할 수 있습니다. 오른쪽으로 드래그하면 밝아지고 왼쪽으로 드래그하면 어두워집니다.
 
-                @Image(source: "C1_15.png", alt: "Rock, Log, Signpost, Snowman을 배치하는 화면 placeholder")
+                @Image(source: "directional-light-intensity-detail.png", alt: "Directional Light의 Intensity를 조절하는 화면")
             }
 
             @Step {
                 오른쪽 Directional Light Component에서 Color 항목을 선택하여 색상 창을 엽니다. Viewport를 확인하면서 겨울 디오라마에 어울리는 조명 색상을 설정합니다.
 
-                @Image(source: "C1_16.png", alt: "눈 효과가 없는 기본 겨울 마을 완성 화면 placeholder")
+                @Image(source: "directional-light-color-detail.png", alt: "Directional Light의 Color를 조절하는 화면")
             }
 
             @Step {
-                `DirectionalLight` Entity를 선택하고 `E` 키를 눌러 Rotate Gizmo로 전환합니다. 회전 링을 드래그하거나 오른쪽 속성 창의 Transform Component에서 Rotation 값을 입력하여 빛의 방향을 조절합니다.
+                왼쪽 목록에서 `DirectionalLight` Entity의 이름이 있는 행을 선택하고 `E` 키를 눌러 Rotate Gizmo로 전환합니다. 회전 링을 드래그하거나 오른쪽 속성 창의 Transform Component에서 Rotation 값을 입력하여 빛의 방향을 조절합니다.
 
-                @Image(source: "C1_17.png", alt: "눈 효과가 없는 기본 겨울 마을 완성 화면 placeholder")
+                Viewport에서 에셋에 빛이 닿는 면과 그림자의 방향이 바뀌는지 확인합니다. 배치와 조명을 확인했다면 다음 장에서 눈사람의 움직임과 눈 효과를 추가합니다.
+
+                @Image(source: "directional-rotation-detail.png", alt: "DirectionalLight Entity와 회전 Gizmo, Rotation 입력란을 표시한 화면")
             }
         }
     }
